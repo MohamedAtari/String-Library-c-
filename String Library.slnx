@@ -1,7 +1,0 @@
-<Solution>
-  <Configurations>
-    <Platform Name="x64" />
-    <Platform Name="x86" />
-  </Configurations>
-  <Project Path="String Library/String Library.vcxproj" Id="7a1a37da-bdbf-44b5-99e4-94927abebc40" />
-</Solution>
